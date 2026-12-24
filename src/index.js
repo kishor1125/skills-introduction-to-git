@@ -6,7 +6,7 @@ const PATTERN_SIZE = 5;
 
 // Colors for blocks (dev-themed)
 const COLORS = {
-  0: "#252526", // Empty
+  0: "#f00029", // Empty
   1: "#f48771", // Bug red
   2: "#4ec9b0", // Function cyan
   3: "#ce9178", // String orange
