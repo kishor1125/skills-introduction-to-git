@@ -3,7 +3,7 @@ const COLS = 10;
 const ROWS = 20;
 const BLOCK_SIZE = 30;
 const PATTERN_SIZE = 5;
-
+//adding the comment from kishore1125. hear you go
 // Colors for blocks (dev-themed)
 const COLORS = {
   0: "#f00029", // Empty
