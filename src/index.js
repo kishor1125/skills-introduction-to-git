@@ -3,7 +3,7 @@ const COLS = 10;
 const ROWS = 20;
 const BLOCK_SIZE = 30;
 const PATTERN_SIZE = 5;
-
+//updating the change from GML
 // Colors for blocks (dev-themed)
 const COLORS = {
   0: "#f00029", // Empty
